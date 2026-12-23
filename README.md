@@ -188,7 +188,3 @@ examples in the Example folder:
 https://github.com/imranmoezkhan/SymManifoldPaper
 
 If you use this package, please cite the manuscript or the publication.
-
-## Licence
-
-Add a `LICENSE` file (e.g. MIT or BSD-3) before release.
